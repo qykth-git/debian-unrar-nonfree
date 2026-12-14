@@ -1,9 +1,9 @@
-unrar-nonfree (1:7.3.3-1) UNRELEASED; urgency=medium
+unrar-nonfree (1:7.3.3-1) unstable; urgency=medium
 
   * New upstream version 7.3.3
   * Rediff patches
 
- -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 14 Dec 2026 23:23:51 +0900
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Tue, 15 Dec 2026 01:17:37 +0900
 
 unrar-nonfree (1:7.3.2-2) unstable; urgency=medium
 
